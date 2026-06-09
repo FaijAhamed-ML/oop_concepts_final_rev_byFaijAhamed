@@ -1,0 +1,8 @@
+package finalmock.q4;
+
+public class Engine {
+    private String type;
+    public  Engine(String type){
+        this.type = type;
+    }
+}
